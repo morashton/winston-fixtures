@@ -1,0 +1,30 @@
+# winston fixtures v1 - maintained by Winston; the badge fetches this file.
+# kick is UTC ISO8601; result is from our team's side, e.g. W 2-1.
+[usa-jamaica-20261213]
+team=USA
+opp=JAMAICA
+comp=FRIENDLY
+kick=2026-12-13T20:30:00Z
+status=SCHED
+result=
+[barca-zaragoza-20261215]
+team=BARCA
+opp=ZARAGOZA
+comp=COPA DEL REY
+kick=2026-12-15T20:00:00Z
+status=SCHED
+result=
+[barca-sociedad-20261219]
+team=BARCA
+opp=REAL SOCIEDAD
+comp=LA LIGA
+kick=2026-12-19T20:00:00Z
+status=SCHED
+result=
+[barca-espanyol-20270102]
+team=BARCA
+opp=ESPANYOL
+comp=LA LIGA
+kick=
+status=TBC
+result=
