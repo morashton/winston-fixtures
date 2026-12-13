@@ -1,5 +1,7 @@
 # winston fixtures v1 - maintained by Winston; the badge fetches this file.
-# kick is UTC ISO8601; result is from our team's side, e.g. W 2-1.
+# All competitions. kick is UTC ISO8601; empty kick + TBC = date known, time
+# not yet confirmed (never record placeholder times). result is from our
+# team's side, e.g. W 2-1.
 [usa-jamaica-20261213]
 team=USA
 opp=JAMAICA
@@ -25,6 +27,55 @@ result=
 team=BARCA
 opp=ESPANYOL
 comp=LA LIGA
+kick=2027-01-02T20:00:00Z
+status=SCHED
+result=
+[barca-osasuna-20270110]
+team=BARCA
+opp=OSASUNA
+comp=LA LIGA
+kick=
+status=TBC
+result=
+[barca-elche-20270117]
+team=BARCA
+opp=ELCHE
+comp=LA LIGA
+kick=
+status=TBC
+result=
+[barca-sporting-20270120]
+team=BARCA
+opp=SPORTING CP
+comp=CHAMPIONS LEAGUE
+kick=2027-01-20T20:00:00Z
+status=SCHED
+result=
+[barca-alaves-20270124]
+team=BARCA
+opp=ALAVES
+comp=LA LIGA
+kick=
+status=TBC
+result=
+[barca-como-20270127]
+team=BARCA
+opp=COMO
+comp=CHAMPIONS LEAGUE
+kick=2027-01-27T20:00:00Z
+status=SCHED
+result=
+[barca-valencia-20270131]
+team=BARCA
+opp=VALENCIA
+comp=LA LIGA
+kick=
+status=TBC
+result=
+[usa-mexico-20270325]
+team=USA
+opp=MEXICO
+comp=NATIONS LEAGUE
 kick=
 status=TBC
 result=
