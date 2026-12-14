@@ -6,9 +6,9 @@
 team=USA
 opp=JAMAICA
 comp=FRIENDLY
-kick=2026-12-13T20:30:00Z
-status=PLAYED
-result=W 4-0
+kick=2026-12-14T23:00:00Z
+status=SCHED
+result=
 [barca-zaragoza-20261215]
 team=BARCA
 opp=ZARAGOZA
