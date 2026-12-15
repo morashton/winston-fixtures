@@ -14,8 +14,8 @@ team=BARCA
 opp=ZARAGOZA
 comp=COPA DEL REY
 kick=2026-12-15T20:00:00Z
-status=SCHED
-result=
+status=PLAYED
+result=W 3-0
 [barca-sociedad-20261219]
 team=BARCA
 opp=REAL SOCIEDAD
