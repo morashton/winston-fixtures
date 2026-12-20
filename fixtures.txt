@@ -21,8 +21,8 @@ team=BARCA
 opp=REAL SOCIEDAD
 comp=LA LIGA
 kick=2026-12-19T20:00:00Z
-status=SCHED
-result=
+status=PLAYED
+result=W 3-0
 [barca-espanyol-20270102]
 team=BARCA
 opp=ESPANYOL
